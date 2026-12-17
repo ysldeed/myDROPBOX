@@ -1,0 +1,303 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    color: #000;
+    background: #fff;
+    line-height: 1.6;
+}
+
+img {
+    display: block;
+    max-width: 100%;
+}
+
+a {
+    color: inherit;
+    text-decoration: none;
+}
+
+.header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 2rem;
+    padding: 1.5rem 8%;
+    position: sticky;
+    top: 0;
+    z-index: 9999;
+    background: #fff;
+}
+
+.logo {
+    width: 10rem;
+}
+
+.logo-link {
+    display: inline-flex;
+    align-items: center;
+    cursor: pointer;
+}
+
+.navigation ul {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 1.5rem;
+    list-style: none;
+}
+
+.navigation a,
+.footer-links a {
+    font-size: .95rem;
+    transition: color .2s ease;
+}
+
+.navigation a:hover {
+    color: #0061ff;
+}
+
+.hero {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 3rem;
+    min-height: 440px;
+    padding: 4.5rem 8%;
+    background: #e4f3ff;
+}
+
+.hero-content {
+    flex: 1 1 52%;
+    max-width: 34rem;
+}
+
+.hero h1 {
+    max-width: 32rem;
+    font-size: clamp(2.4rem, 4vw, 3.4rem);
+    line-height: 1.12;
+    letter-spacing: -1.5px;
+}
+
+.hero p {
+    max-width: 31rem;
+    margin: 1.25rem 0 1.75rem;
+    color: #383838;
+}
+
+.hero-buttons {
+    display: flex;
+    flex-wrap: wrap;
+    gap: .75rem;
+}
+
+.button {
+    display: inline-block;
+    padding: .8rem 1.45rem;
+    border: 1px solid transparent;
+    border-radius: .55rem;
+    font-size: .95rem;
+    font-weight: 600;
+    transition: background .2s ease;
+}
+
+.button-blue {
+    color: #fff;
+    background: #0061ff;
+    border-color: #0061ff;
+}
+
+.button-blue:hover,
+.registration button:hover {
+    background: #004ecc;
+}
+
+.button-light {
+    color: #000;
+    background: #fff;
+    border-color: #d7e5f1;
+}
+
+.button-outline {
+    color: #0061ff;
+    border-color: #0061ff;
+    background: #fff;
+}
+
+.hero-image {
+    flex: 0 1 40%;
+    width: 40%;
+    max-height: 330px;
+    object-fit: contain;
+}
+
+.product {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 3rem;
+    padding: 5rem 8%;
+}
+
+.product-text {
+    max-width: 31rem;
+}
+
+.product h2,
+.registration h2,
+.advantages h2 {
+    font-size: clamp(1.8rem, 3vw, 2.25rem);
+    line-height: 1.2;
+    letter-spacing: -.5px;
+}
+
+.product p {
+    margin: 1.2rem 0 1.5rem;
+    color: #555;
+}
+
+.product-image {
+    width: 36%;
+    max-height: 330px;
+    object-fit: contain;
+}
+
+.advantages {
+    padding: 4rem 8%;
+    text-align: center;
+    background: #e4f3ff;
+}
+
+.advantages h2 {
+    margin-bottom: 2.25rem;
+}
+
+.advantages-list {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 1.25rem;
+}
+
+.advantages-list article {
+    min-height: 175px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    padding: 1.5rem;
+    background: #fff;
+    border: 1px solid rgba(0, 70, 150, .06);
+    border-radius: 14px;
+}
+
+.advantages-list article:hover {
+    background: #f5f9ff;
+    border-color: #0061ff;
+}
+
+.advantages-list img {
+    width: 6rem;
+    height: 6rem;
+    margin: 0 auto 1rem;
+    object-fit: contain;
+}
+
+.advantages-list h3 {
+    font-size: 1.1rem;
+    font-weight: 600;
+}
+
+.registration {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 3rem;
+    padding: 5rem 8%;
+}
+
+.registration-text {
+    max-width: 27rem;
+}
+
+.registration p {
+    margin-top: 1.25rem;
+    color: #555;
+}
+
+.registration form {
+    display: flex;
+    flex-direction: column;
+    gap: .65rem;
+    width: min(100%, 21rem);
+    padding: 2rem;
+    background: #fff;
+    border: 1px solid #e4e8ee;
+    border-radius: 14px;
+}
+
+.registration label {
+    font-size: .9rem;
+    font-weight: 600;
+}
+
+.registration input {
+    width: 100%;
+    padding: .8rem .9rem;
+    margin-bottom: .45rem;
+    border: 1px solid #cbd2dc;
+    border-radius: .45rem;
+    font: inherit;
+}
+
+.registration input:focus {
+    outline: none;
+    border-color: #0061ff;
+    box-shadow: 0 0 0 3px rgba(0, 97, 255, .12);
+}
+
+.registration button {
+    padding: .85rem;
+    color: #fff;
+    background: #0061ff;
+    border: 0;
+    border-radius: .45rem;
+    font: inherit;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background .2s ease;
+}
+
+.footer {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 2rem;
+    padding: 3.5rem 12%;
+    color: #fff;
+    background: #000;
+}
+
+.footer-links {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 2.5rem;
+}
+
+.footer-links div {
+    display: flex;
+    flex-direction: column;
+    gap: .65rem;
+}
+
+.footer-links a {
+    color: #e5e5e5;
+}
+
+.footer-links a:hover {
+    color: #80b5ff;
+}
+
